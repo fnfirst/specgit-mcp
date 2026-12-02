@@ -1,11 +1,11 @@
 {
-  "name": "specgit-mcp",
+  "name": "specgit",
   "owner": {
     "name": "FnFirst",
     "email": "support@specgit.com"
   },
   "metadata": {
-    "description": "Official specgit MCP connector and Cursor plugin for real-time collaborative editing on GitHub docs, Obsidian Canvas boards, and Bases."
+    "description": "Real-time collaborative visual editor on GitHub for Markdown docs, specs, and Obsidian vaults. Edit live from Cursor, Claude, or ChatGPT."
   },
   "plugins": [
     {
