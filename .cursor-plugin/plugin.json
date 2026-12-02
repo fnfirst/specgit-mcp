@@ -36,6 +36,6 @@
     "visual-editor",
     "knowledge-base"
   ],
-  "logo": "assets/logo.png",
+  "logo": "https://specgit.com/brand/specgit-icon-light-512.png",
   "mcp": "mcp.json"
 }
