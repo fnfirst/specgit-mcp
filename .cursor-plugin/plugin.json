@@ -1,12 +1,12 @@
 {
   "name": "specgit",
-  "description": "Real-time collaborative visual editor on GitHub for Markdown docs, specs, and Obsidian vaults. Edit live from Cursor, Claude, or ChatGPT.",
+  "description": "Real-time collaborative visual editor on GitHub for Markdown docs, specs, and Obsidian vaults. Edit live in Cursor, triage inline comments, suggest changes, update Canvas boards, and publish.",
   "version": "1.0.0",
   "author": {
     "name": "FnFirst",
     "email": "support@specgit.com"
   },
-  "homepage": "https://specgit.com/mcp",
+  "homepage": "https://specgit.com",
   "repository": "https://github.com/fnfirst/specgit-mcp",
   "license": "MIT",
   "keywords": [

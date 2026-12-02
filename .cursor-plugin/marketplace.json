@@ -5,7 +5,7 @@
     "email": "support@specgit.com"
   },
   "metadata": {
-    "description": "Real-time collaborative visual editor on GitHub for Markdown docs, specs, and Obsidian vaults. Edit live from Cursor, Claude, or ChatGPT."
+    "description": "Real-time collaborative visual editor on GitHub for Markdown docs, specs, and Obsidian vaults. Edit live in Cursor, triage inline comments, suggest changes, update Canvas boards, and publish."
   },
   "plugins": [
     {

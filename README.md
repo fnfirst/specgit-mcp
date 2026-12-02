@@ -1,6 +1,6 @@
 # specgit MCP
 
-**specgit** (by FnFirst) provides a remote OAuth 2.1 MCP server (`https://specgit.com/api/agent`) with an embedded live editor inside Claude, ChatGPT, and Cursor (via MCP Apps) for real-time collaborative editing and pull request review on GitHub Markdown docs, product specs (`AGENTS.md`, `CLAUDE.md`), Obsidian Canvas boards, and Bases files. It runs as a hosted Streamable HTTP endpoint (Official MCP Registry ID: `com.specgit/docs-agent`) with nothing to build or run locally and no API keys to manage: every person signs in with their own GitHub account and chooses what each agent may do.
+**specgit** (by FnFirst) provides a remote OAuth 2.1 MCP server (`https://specgit.com/api/agent`) with an embedded live editor inside Claude, ChatGPT, and Cursor (via MCP Apps) for real-time collaborative editing and pull request review on GitHub Markdown docs, product specs, agent instructions (`AGENTS.md`, `CLAUDE.md`), Obsidian Canvas boards, and Bases files. It runs as a hosted Streamable HTTP endpoint (Official MCP Registry ID: `com.specgit/docs-agent`) with nothing to build or run locally and no API keys to manage: every person signs in with their own GitHub account and chooses what each agent may do.
 
 ## What the connector does
 
