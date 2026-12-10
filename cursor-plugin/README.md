@@ -1,6 +1,6 @@
 # specgit for Cursor
 
-specgit is a real-time collaborative visual editor built straight on GitHub. Teams write specs, Markdown docs, Obsidian Canvas boards, and Bases visually in a browser or Obsidian without learning Git, while every save stays a commit, every inline comment stays a GitHub pull request thread, and GitHub stays the source of truth.
+specgit feels like a modern doc tool and runs on real GitHub. Teams write specs, Markdown docs, Obsidian Canvas boards, and Bases visually in a browser or Obsidian with live cursors, inline comments, suggested edits, approvals, conflict resolution, and one-click publishing, skipping manual commits, branches, and raw Markdown diffs while every save stays a commit, every comment stays a GitHub pull request thread, and GitHub stays the source of truth.
 
 Connect specgit to Cursor to join your team's live rooms directly from your editor, with the same capabilities teammates and built-in Ask Agent already have.
 
