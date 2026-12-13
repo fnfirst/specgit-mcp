@@ -16,7 +16,7 @@ Connect specgit to Cursor to join your team's live rooms directly from your edit
 
 Sign in with GitHub (no API keys), choose **Read documents**, **Read and comment**, or **Read, comment and edit** and a grant duration, and remove access any time in **Connected agents**.
 
-Reading, reviewing, and commenting work on every plan, including Free. Opening the embedded live editor and editing require the repository owner to be on a paid specgit plan. People can still edit in specgit on any plan. Connected agents run on Cursor's own model and use zero specgit agent usage.
+Reading, reviewing, and commenting work across all repositories on every plan. On Free, Cursor can also open the embedded live editor and edit in 1 active repository (up to 1,000 edits, 100 new or renamed files, and 50 images a month, at 15 writes a minute and 120 an hour). Pro ($8 per seat a month) and Pro Plus ($16 per seat a month) remove the 1-repository and monthly caps for unlimited MCP editing across all repositories. People can still edit in specgit on any plan. Connected agents run on Cursor's own model and use zero specgit agent usage.
 
 **Zero Content Retention:** specgit never keeps a copy of your documents or comments, with narrow exceptions listed at [specgit.com/privacy](https://specgit.com/privacy). GitHub stays the source of truth. What Cursor reads through specgit is processed by Cursor under your agreement with it.
 

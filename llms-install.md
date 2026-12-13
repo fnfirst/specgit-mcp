@@ -75,7 +75,7 @@ Register a remote Streamable HTTP server named `specgit` pointing to `https://sp
 
 ## Access rules and verification
 
-- Reading documents, reviewing, and commenting work on every plan. Editing Markdown documents, Obsidian Canvas boards (`.canvas`), and Obsidian Bases (`.base` YAML files) requires the repository owner on Pro or Pro Plus.
+- Reading documents, reviewing, and commenting work across all repositories on every plan. On Free, connected agents can also open the embedded live editor and edit Markdown documents, Obsidian Canvas boards (`.canvas`), and Obsidian Bases (`.base` YAML files) in 1 active repository (up to 1,000 edits, 100 new or renamed files, and 50 images a month, at 15 writes a minute and 120 an hour; zero specgit agent usage). Pro ($8 per seat a month) and Pro Plus ($16 per seat a month) remove the 1-repository and monthly caps.
 - Read and comment access cannot publish or submit a document for review. With edit access, the agent can propose publishing, submitting for review, or catching up, and an edit grant can also submit for review or publish on documents the person can open (GitHub's branch rules still apply). Only people accept suggestions, and no tool deletes a file.
 - Verify the connection by calling `tools/list` on `https://specgit.com/api/agent` and reading a repository document with `read_document`.
 - Full documentation: `https://specgit.com/developers` and `https://specgit.com/auth.md`.

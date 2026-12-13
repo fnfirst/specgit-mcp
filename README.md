@@ -79,7 +79,7 @@ Add `https://specgit.com/api/agent` as a remote Streamable HTTP MCP server. Clie
 ## Permissions, plans, and privacy
 
 - **Access scopes:** choose **Read documents** (`docs:read`), **Read and comment** (`docs:comment`), or **Read, comment and edit** (`docs:edit`), and choose how long the grant lasts (30 days, 90 days, or until you remove it). Remove any agent at any time in specgit under **Settings**, **Connected agents**, or revoke its token at `https://specgit.com/oauth/revoke`.
-- **Plans:** reading documents, reviewing, and commenting work on every plan, including Free. Editing and opening the embedded live editor require the repository owner to be on Pro or Pro Plus. Outside agents run on your host's own model and use zero specgit agent usage.
+- **Plans:** reading documents, reviewing, and commenting work across all repositories on every plan. On Free, connected agents can also open the embedded live editor and edit in 1 active repository (up to 1,000 edits, 100 new or renamed files, and 50 images a month, at 15 writes a minute and 120 an hour). Pro ($8 per seat a month) and Pro Plus ($16 per seat a month) remove the 1-repository and monthly caps for unlimited MCP editing across all repositories. Outside agents run on your host's own model and use zero specgit agent usage.
 - **Privacy:** Zero Content Retention: specgit never keeps a copy of your documents or comments, with narrow exceptions listed at `https://specgit.com/privacy`. GitHub remains the source of truth. What your connected agent reads through specgit is processed by your host's provider under your agreement with it.
 
 ## Resources
